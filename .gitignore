@@ -1,0 +1,7 @@
+/bin/
+/.settings/
+/.metadata/
+/.classpath
+/.project
+*.class
+db.properties
